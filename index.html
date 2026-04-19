@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML_CODEX | Ta'lim Tizimi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. SPLASH SCREEN -->
+    <div id="splash" class="container">
+        <div class="terminal-icon">>_</div>
+        <h1 class="glow-text">HTML_CODEX</h1>
+        <p class="subtitle">LUMINESCENT TA'LIM TIZIMI</p>
+        
+        <div class="loader-box">
+            <div class="circle outer"></div>
+            <div class="dot"></div>
+        </div>
+
+        <p class="status"><span class="dot-green"></span> Lokal sintaksis daraxtlari sinxronlanmoqda...</p>
+        <div class="version-tag">VERSIYA 2.0.4 - CODENAME NEON</div>
+    </div>
+
+    <!-- 2. ASOSIY MENU (Level tanlash) -->
+    <div id="level-menu" class="container hidden">
+        <h2 class="glow-text">DARAJANI TANLANG</h2>
+        <div id="levels-grid" class="grid"></div>
+    </div>
+
+    <!-- 3. O'YIN MAYDONI -->
+    <div id="quiz-area" class="container hidden">
+        <div class="header-info">
+            <span id="level-title">Level: 1</span>
+            <span id="progress-text">Savol: 1/15</span>
+        </div>
+        <div class="progress-bar"><div id="bar-fill"></div></div>
+        
+        <h3 id="question-text">Savol yuklanmoqda...</h3>
+        <div id="options-box"></div>
+    </div>
+
+    <!-- 4. NATIJA VA MOTIVATSIYA -->
+    <div id="result-screen" class="container hidden">
+        <h2 id="result-title">Natija</h2>
+        <div class="score-circle">
+            <span id="final-score">0</span>%
+        </div>
+        <p id="motivation-text"></p>
+        <div id="result-buttons"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+:root {
+    --neon-cyan: #6ef;
+    --neon-purple: #c07dfc;
+    --dark: #0a0e12;
+    --success: #4efc4e;
+}
+
+body {
+    background: var(--dark);
+    color: white;
+    font-family: 'Courier New', monospace;
+    margin: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    transition: 0.5s;
+}
+
+.hidden { display: none !important; }
+
+/* Splash Animatsiyasi */
+.glow-text {
+    color: var(--neon-cyan);
+    text-shadow: 0 0 15px var(--neon-cyan);
+    letter-spacing: 5px;
+}
+
+.loader-box {
+    position: relative;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.circle.outer {
+    width: 150px;
+    height: 150px;
+    border: 2px solid rgba(110, 255, 255, 0.2);
+    border-radius: 50%;
+    border-top-color: var(--neon-cyan);
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Grid va Tugmalar */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.lvl-btn {
+    padding: 15px;
+    border: 1px solid var(--neon-cyan);
+    background: rgba(110, 255, 255, 0.1);
+    color: var(--neon-cyan);
+    cursor: pointer;
+}
+
+.lvl-btn.locked {
+    opacity: 0.3;
+    cursor: not-allowed;
+    border-color: gray;
+}
+
+.option-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: transparent;
+    border: 1px solid var(--neon-purple);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option-btn:hover { background: var(--neon-purple); color: black; }
+
+.progress-bar {
+    width: 100%;
+    height: 5px;
+    background: #333;
+    margin: 20px 0;
+}
+
+#bar-fill {
+    width: 0%;
+    height: 100%;
+    background: var(--neon-cyan);
+    transition: 0.3s;
+}
+
+.score-circle {
+    font-size: 3rem;
+    color: var(--success);
+    margin: 20px 0;
+}
